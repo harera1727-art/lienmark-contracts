@@ -4,7 +4,6 @@ Lienmark is a shared registry on Stellar that helps lenders stop the same car, g
 
 Soroban (Rust) registry that stops the same movable asset being pledged to two lenders.
 
-> Status: design stage. Nothing is deployed or audited.
 
 ## The problem
 A borrower can offer one car, generator or machine to several lenders who don't share records. Lienmark gives lenders a shared place to check for a claim before paying out, and to record their own.
